@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 10" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Clawd (Claude Code) pixel mascot — pure transparent background, exact silhouette -->
+  <path fill="#D97757" fill-rule="evenodd"
+        d="M2,0 H13 V3 H15 V5 H13 V7 H12 V9 H11 V7 H10 V9 H9 V7 H6 V9 H5 V7 H4 V9 H3 V7 H2 V5 H0 V3 H2 Z
+           M4,2 V4 H5 V2 Z
+           M10,2 V4 H11 V2 Z"/>
+</svg>

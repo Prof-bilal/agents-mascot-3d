@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Name=Omarchy Agent Mascots
+Comment=Interactive 20-agent desktop mascots, zero-token Arena battles, Story Mode, and CLI chat bar
+Exec=omarchy-mascot --all
+Icon=omarchy-mascot
+Terminal=false
+Categories=Utility;Development;
+StartupNotify=false
+Actions=toggle;arena;doctor;
+
+[Desktop Action toggle]
+Name=Toggle Overlay (Show/Hide)
+Exec=omarchy-mascot --toggle
+
+[Desktop Action arena]
+Name=Launch in Arena Mode
+Exec=omarchy-mascot --all --arena
+
+[Desktop Action doctor]
+Name=Run Diagnostics (--doctor)
+Exec=omarchy-mascot --doctor
+Terminal=true

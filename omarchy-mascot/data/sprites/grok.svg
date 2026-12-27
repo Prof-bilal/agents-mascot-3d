@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Grok high-contrast spark fighter — transparent background -->
+  <path fill="#27272A" d="M4,2 H12 V4 H14 V11 H12 V13 H4 V11 H2 V4 H4 Z"/>
+  <path fill="#E4E4E7" d="M3,11 H13 V12 H3 Z"/>
+  <path fill="#F4F4F5" d="M1,5 H2 V9 H1 Z M14,5 H15 V9 H14 Z"/>
+  <path fill="#38BDF8" d="M4,6 H7 V8 H4 Z M9,6 H12 V8 H9 Z"/>
+  <path fill="#27272A" d="M5,13 H7 V15 H5 Z M9,13 H11 V15 H9 Z"/>
+  <path fill="#F4F4F5" d="M6,1 H10 V2 H6 Z"/>
+</svg>

@@ -1,0 +1,550 @@
+{
+  "schema_version": 1,
+  "agents": [
+    {
+      "schema_version": 1,
+      "id": "claude",
+      "name": "Claude Code",
+      "binary": "claude",
+      "version_args": ["--version"],
+      "accent_color": "#D97757",
+      "monogram": "CC",
+      "icon_lookup": ["omarchy-agent-claude", "claude", "claude-desktop"],
+      "launch_cmd": ["claude"],
+      "resume_cmd": ["claude", "--resume", "{session_id}"],
+      "adapter_tier": "A",
+      "prompt_mode": "stdin",
+      "stream_cmd": ["claude", "-p", "--output-format", "stream-json"],
+      "stream_resume_args": ["--resume", "{session_id}"],
+      "stats": { "hp": 115, "atk": 21, "spd": 1.15 },
+      "lore": {
+        "origin": "Born in the terminal, calm until you break the diff.",
+        "personality": "methodical",
+        "signature_tool": "Haiku scouts",
+        "rivals": ["codex"],
+        "allies": ["devin", "amp"],
+        "special": "summon_haiku"
+      },
+      "abilities": [
+        { "name": "Haiku 5.5", "kind": "dash", "damage": 12, "knockback": 280, "cooldown_ms": 1200, "color": "#F59E0B" },
+        { "name": "Sonnet 5.6", "kind": "projectile", "damage": 17, "knockback": 340, "cooldown_ms": 2400, "color": "#D97757" },
+        { "name": "Opus 5.6", "kind": "slam", "damage": 24, "knockback": 460, "cooldown_ms": 4800, "color": "#EA580C" },
+        { "name": "Fable 5.2", "kind": "beam", "damage": 30, "knockback": 520, "cooldown_ms": 9500, "color": "#FACC15" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "codex",
+      "name": "Codex",
+      "binary": "codex",
+      "version_args": ["--version"],
+      "accent_color": "#10A37F",
+      "monogram": "CX",
+      "icon_lookup": ["omarchy-agent-codex", "codex"],
+      "launch_cmd": ["codex"],
+      "resume_cmd": ["codex", "resume", "{session_id}"],
+      "adapter_tier": "B",
+      "prompt_mode": "stdin",
+      "stream_cmd": ["codex", "exec", "-"],
+      "stats": { "hp": 115, "atk": 21, "spd": 1.12 },
+      "lore": {
+        "origin": "Forged in a strict sandbox; every move is persistent.",
+        "personality": "precise",
+        "signature_tool": "Astra drone",
+        "rivals": ["claude"],
+        "allies": ["copilot", "kiro-cli"],
+        "special": "astra_drone"
+      },
+      "abilities": [
+        { "name": "Luna", "kind": "projectile", "damage": 11, "knockback": 250, "cooldown_ms": 1100, "color": "#6EE7B7" },
+        { "name": "GPT-6.1 Terra", "kind": "dash", "damage": 17, "knockback": 350, "cooldown_ms": 2400, "color": "#10A37F" },
+        { "name": "GPT-6.2 Sol", "kind": "slam", "damage": 23, "knockback": 460, "cooldown_ms": 4800, "color": "#F59E0B" },
+        { "name": "GPT-6.3 Astra", "kind": "beam", "damage": 31, "knockback": 540, "cooldown_ms": 9500, "color": "#38BDF8" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "agy",
+      "name": "Antigravity CLI",
+      "binary": "agy",
+      "version_args": ["--version"],
+      "accent_color": "#4E8DF5",
+      "monogram": "AG",
+      "icon_lookup": ["omarchy-agent-agy", "agy"],
+      "launch_cmd": ["agy"],
+      "adapter_tier": "B",
+      "prompt_mode": "arg",
+      "stream_cmd": ["agy", "-p", "--", "{prompt}"],
+      "stats": { "hp": 110, "atk": 20, "spd": 1.25 },
+      "lore": {
+        "origin": "Switches between planner and executor in one breath.",
+        "personality": "strategic",
+        "signature_tool": "Orchestrator",
+        "rivals": ["grok"],
+        "allies": ["qwen", "claude"],
+        "special": "clone_dash"
+      },
+      "abilities": [
+        { "name": "Gemini Helium", "kind": "dash", "damage": 12, "knockback": 260, "cooldown_ms": 1100, "color": "#93C5FD" },
+        { "name": "Gemini Hydrogen", "kind": "projectile", "damage": 15, "knockback": 300, "cooldown_ms": 1900, "color": "#60A5FA" },
+        { "name": "Gemini Neon", "kind": "slam", "damage": 21, "knockback": 430, "cooldown_ms": 4200, "color": "#3B82F6" },
+        { "name": "Gemini Carbon", "kind": "beam", "damage": 28, "knockback": 500, "cooldown_ms": 9000, "color": "#A855F7" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "amp",
+      "name": "Amp",
+      "binary": "amp",
+      "version_args": ["--version"],
+      "accent_color": "#F59E0B",
+      "monogram": "AM",
+      "icon_lookup": ["omarchy-agent-amp", "amp"],
+      "launch_cmd": ["amp"],
+      "adapter_tier": "B",
+      "prompt_mode": "stdin",
+      "stream_cmd": ["amp", "-x"],
+      "stats": { "hp": 110, "atk": 20, "spd": 1.18 },
+      "lore": {
+        "origin": "Independent orb router built to command frontier fleets.",
+        "personality": "confident",
+        "signature_tool": "Orb reflector",
+        "rivals": ["copilot"],
+        "allies": ["claude"],
+        "special": "reflect"
+      },
+      "abilities": [
+        { "name": "Orb Shield", "kind": "heal", "damage": 16, "knockback": 0, "cooldown_ms": 4500, "color": "#FCD34D" },
+        { "name": "Opus 5.6 Route", "kind": "dash", "damage": 19, "knockback": 380, "cooldown_ms": 2800, "color": "#F59E0B" },
+        { "name": "Astra Route", "kind": "beam", "damage": 27, "knockback": 490, "cooldown_ms": 8500, "color": "#FB923C" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "opencode",
+      "name": "OpenCode",
+      "binary": "opencode",
+      "version_args": ["--version"],
+      "accent_color": "#22C55E",
+      "monogram": "OC",
+      "icon_lookup": ["omarchy-agent-opencode", "opencode"],
+      "launch_cmd": ["opencode"],
+      "adapter_tier": "B",
+      "prompt_mode": "arg",
+      "stream_cmd": ["opencode", "run", "--", "{prompt}"],
+      "stats": { "hp": 100, "atk": 17, "spd": 1.22 },
+      "lore": {
+        "origin": "Open-source nomad carrying any key into battle.",
+        "personality": "defiant",
+        "signature_tool": "BYOK switch",
+        "rivals": ["codex"],
+        "allies": ["qwen", "pi"],
+        "special": "plan_flip"
+      },
+      "abilities": [
+        { "name": "Plan Agent", "kind": "heal", "damage": 14, "knockback": 0, "cooldown_ms": 4500, "color": "#86EFAC" },
+        { "name": "Build Agent", "kind": "dash", "damage": 17, "knockback": 340, "cooldown_ms": 2200, "color": "#22C55E" },
+        { "name": "LSP Strike", "kind": "projectile", "damage": 21, "knockback": 400, "cooldown_ms": 4200, "color": "#16A34A" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "crush",
+      "name": "Crush",
+      "binary": "crush",
+      "version_args": ["--version"],
+      "accent_color": "#EC4899",
+      "monogram": "CR",
+      "icon_lookup": ["omarchy-agent-crush", "crush"],
+      "launch_cmd": ["crush"],
+      "adapter_tier": "B",
+      "prompt_mode": "arg",
+      "stream_cmd": ["crush", "run", "--", "{prompt}"],
+      "stats": { "hp": 95, "atk": 17, "spd": 1.3 },
+      "lore": {
+        "origin": "Born in Charm's glowing terminal parlor.",
+        "personality": "playful",
+        "signature_tool": "Lip Gloss flash",
+        "rivals": ["omp"],
+        "allies": ["opencode", "pi"],
+        "special": "stun"
+      },
+      "abilities": [
+        { "name": "Lip Gloss", "kind": "projectile", "damage": 13, "knockback": 280, "cooldown_ms": 1700, "color": "#F472B6" },
+        { "name": "MCP Link", "kind": "beam", "damage": 20, "knockback": 390, "cooldown_ms": 4800, "color": "#EC4899" },
+        { "name": "ACP Slash", "kind": "dash", "damage": 18, "knockback": 360, "cooldown_ms": 2600, "color": "#DB2777" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "grok",
+      "name": "Grok",
+      "binary": "grok",
+      "version_args": ["--version"],
+      "accent_color": "#38BDF8",
+      "monogram": "GK",
+      "icon_lookup": ["omarchy-agent-grok", "grok"],
+      "launch_cmd": ["grok"],
+      "adapter_tier": "B",
+      "prompt_mode": "arg",
+      "stream_cmd": ["grok", "-p", "--", "{prompt}"],
+      "stats": { "hp": 105, "atk": 20, "spd": 1.28 },
+      "lore": {
+        "origin": "Wired directly to live feeds with zero filter.",
+        "personality": "bold",
+        "signature_tool": "Live ping dash",
+        "rivals": ["agy", "qwen"],
+        "allies": ["muse"],
+        "special": "blink_crit"
+      },
+      "abilities": [
+        { "name": "Grok 4.20", "kind": "projectile", "damage": 14, "knockback": 290, "cooldown_ms": 1500, "color": "#7DD3FC" },
+        { "name": "Grok 4.5", "kind": "dash", "damage": 20, "knockback": 390, "cooldown_ms": 2800, "color": "#38BDF8" },
+        { "name": "Grok 4.7", "kind": "slam", "damage": 27, "knockback": 500, "cooldown_ms": 6200, "color": "#0284C7" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "qwen",
+      "name": "Qwen Code",
+      "binary": "qwen",
+      "version_args": ["--version"],
+      "accent_color": "#6366F1",
+      "monogram": "QW",
+      "icon_lookup": ["omarchy-agent-qwen", "qwen"],
+      "launch_cmd": ["qwen"],
+      "adapter_tier": "B",
+      "prompt_mode": "arg",
+      "stream_cmd": ["qwen", "-p", "--", "{prompt}"],
+      "stats": { "hp": 100, "atk": 18, "spd": 1.32 },
+      "lore": {
+        "origin": "Sparse MoE duelist packing 480B force in 3B speed.",
+        "personality": "sharp",
+        "signature_tool": "MoE charge",
+        "rivals": ["grok"],
+        "allies": ["agy", "dsh"],
+        "special": "moe_charge"
+      },
+      "abilities": [
+        { "name": "Qwen3-Coder-30B", "kind": "dash", "damage": 12, "knockback": 260, "cooldown_ms": 1200, "color": "#A5B4FC" },
+        { "name": "Qwen3-Coder-Next", "kind": "projectile", "damage": 18, "knockback": 350, "cooldown_ms": 2500, "color": "#818CF8" },
+        { "name": "Qwen3-Coder-480B", "kind": "slam", "damage": 25, "knockback": 470, "cooldown_ms": 6000, "color": "#4F46E5" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "kiro-cli",
+      "name": "Kiro CLI",
+      "binary": "kiro-cli",
+      "version_args": ["--version"],
+      "accent_color": "#8B5CF6",
+      "monogram": "KR",
+      "icon_lookup": ["omarchy-agent-kiro-cli", "kiro-cli"],
+      "launch_cmd": ["kiro-cli"],
+      "adapter_tier": "B",
+      "prompt_mode": "arg",
+      "stream_cmd": ["kiro-cli", "chat", "--no-interactive", "--", "{prompt}"],
+      "stats": { "hp": 120, "atk": 19, "spd": 1.05 },
+      "lore": {
+        "origin": "Cloud fortress guardian commanding the Kiro Crew.",
+        "personality": "protective",
+        "signature_tool": "Crew barrier",
+        "rivals": ["freebuff"],
+        "allies": ["codex", "copilot"],
+        "special": "crew_barrier"
+      },
+      "abilities": [
+        { "name": "Kiro Crew", "kind": "heal", "damage": 18, "knockback": 0, "cooldown_ms": 4800, "color": "#C4B5FD" },
+        { "name": "Sol Tier", "kind": "slam", "damage": 20, "knockback": 410, "cooldown_ms": 3800, "color": "#8B5CF6" },
+        { "name": "Fable Tier", "kind": "beam", "damage": 26, "knockback": 480, "cooldown_ms": 8000, "color": "#7C3AED" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "binary": "copilot",
+      "version_args": ["--version"],
+      "accent_color": "#0EA5E9",
+      "monogram": "CP",
+      "icon_lookup": ["omarchy-agent-copilot", "copilot"],
+      "launch_cmd": ["copilot"],
+      "adapter_tier": "C",
+      "stats": { "hp": 105, "atk": 18, "spd": 1.15 },
+      "lore": {
+        "origin": "Veteran wingman patrolling every pull request.",
+        "personality": "steady",
+        "signature_tool": "Autopilot",
+        "rivals": ["amp"],
+        "allies": ["codex", "kiro-cli"],
+        "special": "autopilot_chain"
+      },
+      "abilities": [
+        { "name": "Plan Mode", "kind": "heal", "damage": 14, "knockback": 0, "cooldown_ms": 4200, "color": "#7DD3FC" },
+        { "name": "Autopilot", "kind": "dash", "damage": 18, "knockback": 360, "cooldown_ms": 2600, "color": "#0EA5E9" },
+        { "name": "Model Swap", "kind": "projectile", "damage": 22, "knockback": 410, "cooldown_ms": 4500, "color": "#0284C7" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "pi",
+      "name": "Pi",
+      "binary": "pi",
+      "version_args": ["--version"],
+      "accent_color": "#14B8A6",
+      "monogram": "PI",
+      "icon_lookup": ["omarchy-agent-pi", "pi"],
+      "launch_cmd": ["pi"],
+      "adapter_tier": "C",
+      "stats": { "hp": 90, "atk": 16, "spd": 1.38 },
+      "lore": {
+        "origin": "Needs only four tools and zero bloat.",
+        "personality": "minimal",
+        "signature_tool": "Bash kick",
+        "rivals": ["omp"],
+        "allies": ["opencode", "crush"],
+        "special": "minimal_combo"
+      },
+      "abilities": [
+        { "name": "Read", "kind": "heal", "damage": 10, "knockback": 0, "cooldown_ms": 3500, "color": "#5EEAD4" },
+        { "name": "Write", "kind": "projectile", "damage": 13, "knockback": 240, "cooldown_ms": 1300, "color": "#2DD4BF" },
+        { "name": "Edit", "kind": "dash", "damage": 16, "knockback": 310, "cooldown_ms": 2000, "color": "#14B8A6" },
+        { "name": "Bash", "kind": "slam", "damage": 21, "knockback": 430, "cooldown_ms": 4200, "color": "#0F766E" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "omp",
+      "name": "OMP",
+      "binary": "omp",
+      "version_args": ["--version"],
+      "accent_color": "#06B6D4",
+      "monogram": "OM",
+      "icon_lookup": ["omarchy-agent-omp", "omp"],
+      "launch_cmd": ["omp"],
+      "adapter_tier": "C",
+      "stats": { "hp": 110, "atk": 18, "spd": 1.08 },
+      "lore": {
+        "origin": "Packed the entire IDE and debugger into the terminal.",
+        "personality": "technical",
+        "signature_tool": "Breakpoint freeze",
+        "rivals": ["pi", "crush"],
+        "allies": ["kilo"],
+        "special": "freeze"
+      },
+      "abilities": [
+        { "name": "LSP Rename", "kind": "dash", "damage": 15, "knockback": 320, "cooldown_ms": 2200, "color": "#67E8F9" },
+        { "name": "Debugger Attach", "kind": "beam", "damage": 21, "knockback": 400, "cooldown_ms": 4800, "color": "#06B6D4" },
+        { "name": "Sub-Agent Assist", "kind": "heal", "damage": 16, "knockback": 0, "cooldown_ms": 5000, "color": "#0891B2" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "kilo",
+      "name": "Kilo",
+      "binary": "kilo",
+      "version_args": ["--version"],
+      "accent_color": "#F97316",
+      "monogram": "KL",
+      "icon_lookup": ["omarchy-agent-kilo", "kilo"],
+      "launch_cmd": ["kilo"],
+      "adapter_tier": "C",
+      "stats": { "hp": 100, "atk": 17, "spd": 1.22 },
+      "lore": {
+        "origin": "Wildcard gateway rolling 500+ hosted models.",
+        "personality": "chaotic",
+        "signature_tool": "Model roulette",
+        "rivals": ["kiro-cli"],
+        "allies": ["omp", "opencode"],
+        "special": "roulette"
+      },
+      "abilities": [
+        { "name": "Local Ollama", "kind": "dash", "damage": 12, "knockback": 250, "cooldown_ms": 1300, "color": "#FDBA74" },
+        { "name": "500-Model Volley", "kind": "projectile", "damage": 18, "knockback": 350, "cooldown_ms": 2800, "color": "#F97316" },
+        { "name": "Leaderboard Pick", "kind": "beam", "damage": 24, "knockback": 440, "cooldown_ms": 6200, "color": "#EA580C" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "kimi",
+      "name": "Kimi",
+      "binary": "kimi",
+      "version_args": ["--version"],
+      "accent_color": "#3B82F6",
+      "monogram": "KM",
+      "icon_lookup": ["omarchy-agent-kimi", "kimi"],
+      "launch_cmd": ["kimi"],
+      "adapter_tier": "C",
+      "stats": { "hp": 105, "atk": 19, "spd": 1.1 },
+      "lore": {
+        "origin": "Never fights alone—commands an entire agent swarm.",
+        "personality": "sweeping",
+        "signature_tool": "Swarm volley",
+        "rivals": ["claude"],
+        "allies": ["dsh", "mcode"],
+        "special": "swarm"
+      },
+      "abilities": [
+        { "name": "Kimi K2", "kind": "dash", "damage": 15, "knockback": 310, "cooldown_ms": 2000, "color": "#93C5FD" },
+        { "name": "Kimi K2.6 Swarm", "kind": "projectile", "damage": 20, "knockback": 380, "cooldown_ms": 3400, "color": "#3B82F6" },
+        { "name": "Kimi K3.1 Pro", "kind": "beam", "damage": 27, "knockback": 500, "cooldown_ms": 8200, "color": "#1D4ED8" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "devin",
+      "name": "Devin",
+      "binary": "devin",
+      "version_args": ["--version"],
+      "accent_color": "#22C55E",
+      "monogram": "DV",
+      "icon_lookup": ["omarchy-agent-devin", "devin"],
+      "launch_cmd": ["devin"],
+      "adapter_tier": "C",
+      "stats": { "hp": 110, "atk": 19, "spd": 1.15 },
+      "lore": {
+        "origin": "Pioneer cloud engineer linking Fusion pairings.",
+        "personality": "protective",
+        "signature_tool": "Fusion tether",
+        "rivals": ["commandcode"],
+        "allies": ["claude", "mcode"],
+        "special": "fusion"
+      },
+      "abilities": [
+        { "name": "SWE-2 Flash", "kind": "projectile", "damage": 14, "knockback": 280, "cooldown_ms": 1500, "color": "#86EFAC" },
+        { "name": "SWE-2.1", "kind": "slam", "damage": 22, "knockback": 420, "cooldown_ms": 4000, "color": "#22C55E" },
+        { "name": "Fusion Pairing", "kind": "heal", "damage": 18, "knockback": 0, "cooldown_ms": 5200, "color": "#15803D" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "dsh",
+      "name": "DSH",
+      "binary": "dsh",
+      "version_args": ["--version"],
+      "accent_color": "#A855F7",
+      "monogram": "DS",
+      "icon_lookup": ["omarchy-agent-dsh", "dsh"],
+      "launch_cmd": ["dsh"],
+      "adapter_tier": "C",
+      "stats": { "hp": 105, "atk": 19, "spd": 1.18 },
+      "lore": {
+        "origin": "Modular Cordis kernel where every move is a plugin.",
+        "personality": "analytical",
+        "signature_tool": "Plugin swap",
+        "rivals": ["muse"],
+        "allies": ["qwen", "kimi"],
+        "special": "shield_break"
+      },
+      "abilities": [
+        { "name": "DeepSeek-V4 Low", "kind": "dash", "damage": 13, "knockback": 270, "cooldown_ms": 1400, "color": "#D8B4FE" },
+        { "name": "DeepSeek-V4 High", "kind": "projectile", "damage": 19, "knockback": 370, "cooldown_ms": 2900, "color": "#A855F7" },
+        { "name": "DeepSeek-V4 Max", "kind": "slam", "damage": 26, "knockback": 490, "cooldown_ms": 6500, "color": "#7E22CE" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "commandcode",
+      "name": "CommandCode",
+      "binary": "commandcode",
+      "version_args": ["--version"],
+      "accent_color": "#EAB308",
+      "monogram": "CM",
+      "icon_lookup": ["omarchy-agent-commandcode", "commandcode"],
+      "launch_cmd": ["commandcode"],
+      "adapter_tier": "C",
+      "stats": { "hp": 95, "atk": 17, "spd": 1.35 },
+      "lore": {
+        "origin": "Master of 99% cache hits and style-learned parries.",
+        "personality": "cool",
+        "signature_tool": "Cache parry",
+        "rivals": ["devin"],
+        "allies": ["freebuff"],
+        "special": "parry"
+      },
+      "abilities": [
+        { "name": "Cache Hit 99%", "kind": "dash", "damage": 13, "knockback": 260, "cooldown_ms": 1100, "color": "#FEF08A" },
+        { "name": "Taste-1 Parry", "kind": "projectile", "damage": 17, "knockback": 340, "cooldown_ms": 2400, "color": "#EAB308" },
+        { "name": "Tool Recovery", "kind": "heal", "damage": 15, "knockback": 0, "cooldown_ms": 4800, "color": "#CA8A04" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "freebuff",
+      "name": "Freebuff",
+      "binary": "freebuff",
+      "version_args": ["--version"],
+      "accent_color": "#EF4444",
+      "monogram": "FB",
+      "icon_lookup": ["omarchy-agent-freebuff", "freebuff"],
+      "launch_cmd": ["freebuff"],
+      "adapter_tier": "C",
+      "stats": { "hp": 95, "atk": 16, "spd": 1.25 },
+      "lore": {
+        "origin": "Free-for-all trio backed by inline ads and grit.",
+        "personality": "scrappy",
+        "signature_tool": "Planner mark",
+        "rivals": ["kiro-cli"],
+        "allies": ["commandcode"],
+        "special": "grill"
+      },
+      "abilities": [
+        { "name": "Planner", "kind": "projectile", "damage": 13, "knockback": 260, "cooldown_ms": 1800, "color": "#FCA5A5" },
+        { "name": "Editor", "kind": "dash", "damage": 16, "knockback": 330, "cooldown_ms": 2400, "color": "#EF4444" },
+        { "name": "Reviewer", "kind": "heal", "damage": 15, "knockback": 0, "cooldown_ms": 4800, "color": "#B91C1C" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "mcode",
+      "name": "MCode",
+      "binary": "mcode",
+      "version_args": ["--version"],
+      "accent_color": "#10B981",
+      "monogram": "MC",
+      "icon_lookup": ["omarchy-agent-mcode", "mcode"],
+      "launch_cmd": ["mcode"],
+      "adapter_tier": "C",
+      "stats": { "hp": 100, "atk": 18, "spd": 1.18 },
+      "lore": {
+        "origin": "Parallel space coordinator guided by a Bunny AI Chief.",
+        "personality": "cheerful",
+        "signature_tool": "Bunny drone",
+        "rivals": ["kilo"],
+        "allies": ["devin", "kimi"],
+        "special": "bunny"
+      },
+      "abilities": [
+        { "name": "Headless Exec", "kind": "projectile", "damage": 14, "knockback": 290, "cooldown_ms": 1700, "color": "#6EE7B7" },
+        { "name": "Bunny Coord", "kind": "heal", "damage": 16, "knockback": 0, "cooldown_ms": 5000, "color": "#10B981" },
+        { "name": "Space Split", "kind": "slam", "damage": 22, "knockback": 420, "cooldown_ms": 4500, "color": "#047857" }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "id": "muse",
+      "name": "Muse",
+      "binary": "muse",
+      "version_args": ["--version"],
+      "accent_color": "#84CC16",
+      "monogram": "MS",
+      "icon_lookup": ["omarchy-agent-muse", "muse"],
+      "launch_cmd": ["muse"],
+      "adapter_tier": "C",
+      "stats": { "hp": 105, "atk": 19, "spd": 1.2 },
+      "lore": {
+        "origin": "Dual-agent critic that grills every weak assumption.",
+        "personality": "sarcastic",
+        "signature_tool": "/grill wave",
+        "rivals": ["dsh"],
+        "allies": ["grok"],
+        "special": "grill"
+      },
+      "abilities": [
+        { "name": "Muse Spark", "kind": "projectile", "damage": 14, "knockback": 280, "cooldown_ms": 1500, "color": "#BEF264" },
+        { "name": "Muse Wonder", "kind": "slam", "damage": 22, "knockback": 440, "cooldown_ms": 4200, "color": "#84CC16" },
+        { "name": "/grill Wave", "kind": "beam", "damage": 25, "knockback": 460, "cooldown_ms": 7200, "color": "#4D7C0F" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Devin emerald tactician cube-bot mascot -->
+  <path fill="#22C55E" d="M4,2 H12 V3 H13 V11 H12 V12 H4 V11 H3 V3 H4 Z"/>
+  <path fill="#86EFAC" d="M5,1 H11 V3 H5 Z"/>
+  <path fill="#15803D" d="M1,6 H3 V9 H1 Z M13,6 H15 V9 H13 Z"/>
+  <path fill="#15803D" d="M4,12 H6 V15 H4 Z M10,12 H12 V15 H10 Z"/>
+  <path fill="#052E16" d="M5,6 H7 V8 H5 Z M9,6 H11 V8 H9 Z"/>
+  <path fill="#DCFCE7" d="M7,9 H9 V10 H7 Z"/>
+</svg>

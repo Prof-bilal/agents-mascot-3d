@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Kiro violet armored tank-spirit mascot -->
+  <path fill="#8B5CF6" d="M3,2 H13 V4 H14 V11 H12 V13 H4 V11 H2 V4 H3 Z"/>
+  <path fill="#C4B5FD" d="M4,1 H12 V3 H4 Z"/>
+  <path fill="#6D28D9" d="M1,5 H2 V10 H1 Z M14,5 H15 V10 H14 Z"/>
+  <path fill="#6D28D9" d="M4,13 H7 V15 H4 Z M9,13 H12 V15 H9 Z"/>
+  <path fill="#EDE9FE" d="M4,6 H7 V8 H4 Z M9,6 H12 V8 H9 Z"/>
+</svg>

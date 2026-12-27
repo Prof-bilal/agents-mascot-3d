@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Kimi blue crescent-moon mage mascot -->
+  <path fill="#3B82F6" d="M5,1 H11 V2 H13 V4 H14 V11 H12 V13 H4 V11 H2 V4 H3 V2 H5 Z"/>
+  <path fill="#93C5FD" d="M6,1 H10 V3 H12 V5 H8 V3 H6 Z"/>
+  <path fill="#1D4ED8" d="M0,5 H2 V8 H0 Z M14,5 H16 V8 H14 Z"/>
+  <path fill="#EFF6FF" d="M5,6 H7 V9 H5 Z M9,6 H11 V9 H9 Z"/>
+  <path fill="#1E3A8A" d="M6,7 H7 V8 H6 Z M10,7 H11 V8 H10 Z"/>
+  <path fill="#3B82F6" d="M5,13 H7 V15 H5 Z M9,13 H11 V15 H9 Z"/>
+</svg>

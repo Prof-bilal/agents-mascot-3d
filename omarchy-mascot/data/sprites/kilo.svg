@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Kilo orange horned-ranger mascot -->
+  <path fill="#F97316" d="M3,3 H13 V12 H3 Z"/>
+  <path fill="#EA580C" d="M2,1 H4 V4 H2 Z M12,1 H14 V4 H12 Z"/>
+  <path fill="#FDBA74" d="M1,6 H3 V8 H1 Z M13,6 H15 V8 H13 Z"/>
+  <path fill="#F97316" d="M4,12 H6 V15 H4 Z M10,12 H12 V15 H10 Z"/>
+  <path fill="#431407" d="M5,6 H7 V9 H5 Z M9,6 H11 V9 H9 Z"/>
+</svg>

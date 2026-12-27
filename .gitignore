@@ -1,0 +1,7 @@
+build/
+*.o
+*.a
+*.user
+.qmlls.build.ini
+__pycache__/
+*.pyc

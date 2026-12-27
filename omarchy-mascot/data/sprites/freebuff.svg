@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Freebuff crimson trio-blob mascot -->
+  <path fill="#EF4444" d="M4,2 H12 V3 H14 V11 H12 V13 H4 V11 H2 V3 H4 Z"/>
+  <path fill="#FCA5A5" d="M5,1 H7 V3 H5 Z M9,1 H11 V3 H9 Z"/>
+  <path fill="#B91C1C" d="M0,7 H2 V9 H0 Z M14,7 H16 V9 H14 Z"/>
+  <path fill="#FFFFFF" d="M4,6 H7 V8 H4 Z M9,6 H12 V8 H9 Z"/>
+  <path fill="#450A0A" d="M5,7 H6 V8 H5 Z M10,7 H11 V8 H10 Z"/>
+  <path fill="#B91C1C" d="M4,13 H6 V15 H4 Z M10,13 H12 V15 H10 Z"/>
+</svg>

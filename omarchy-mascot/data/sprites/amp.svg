@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Amp golden lightning orb mascot -->
+  <path fill="#F59E0B" d="M5,1 H11 V2 H13 V4 H14 V10 H13 V12 H11 V13 H5 V12 H3 V10 H2 V4 H3 V2 H5 Z"/>
+  <path fill="#FCD34D" d="M6,2 H10 V3 H12 V6 H4 V3 H6 Z"/>
+  <path fill="#F59E0B" d="M7,13 H9 V15 H7 Z M0,6 H2 V8 H0 Z M14,6 H16 V8 H14 Z"/>
+  <path fill="#1E1B18" d="M5,6 H7 V8 H5 Z M9,6 H11 V8 H9 Z"/>
+  <path fill="#FFFBEB" d="M7,9 H9 V11 H7 Z"/>
+</svg>

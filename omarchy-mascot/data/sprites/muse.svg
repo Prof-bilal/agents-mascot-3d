@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Muse lime spark-caster mascot -->
+  <path fill="#84CC16" d="M4,2 H12 V4 H14 V10 H12 V12 H4 V10 H2 V4 H4 Z"/>
+  <path fill="#D9F99D" d="M6,0 H10 V2 H6 Z M1,2 H3 V4 H1 Z M13,2 H15 V4 H13 Z"/>
+  <path fill="#4D7C0F" d="M0,6 H2 V8 H0 Z M14,6 H16 V8 H14 Z"/>
+  <path fill="#4D7C0F" d="M5,12 H7 V15 H5 Z M9,12 H11 V15 H9 Z"/>
+  <path fill="#1A2E05" d="M5,6 H7 V8 H5 Z M9,6 H11 V8 H9 Z"/>
+</svg>

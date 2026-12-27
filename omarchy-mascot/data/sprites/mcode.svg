@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- MCode emerald bunny-coordinator mascot -->
+  <path fill="#10B981" d="M4,0 H6 V4 H10 V0 H12 V5 H13 V12 H11 V13 H5 V12 H3 V5 H4 Z"/>
+  <path fill="#6EE7B7" d="M4,1 H5 V4 H4 Z M11,1 H12 V4 H11 Z"/>
+  <path fill="#047857" d="M1,7 H3 V9 H1 Z M13,7 H15 V9 H13 Z"/>
+  <path fill="#047857" d="M5,13 H7 V15 H5 Z M9,13 H11 V15 H9 Z"/>
+  <path fill="#ECFDF5" d="M5,7 H7 V9 H5 Z M9,7 H11 V9 H9 Z"/>
+</svg>

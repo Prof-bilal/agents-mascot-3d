@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Pi minimalist teal monk mascot -->
+  <path fill="#14B8A6" d="M2,2 H14 V5 H12 V14 H9 V5 H7 V14 H4 V5 H2 Z"/>
+  <path fill="#5EEAD4" d="M2,2 H14 V4 H2 Z"/>
+  <path fill="#042F2E" d="M4,6 H6 V8 H4 Z M10,6 H12 V8 H10 Z"/>
+</svg>

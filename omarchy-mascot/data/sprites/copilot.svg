@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Copilot sky-blue aviator visor mascot -->
+  <path fill="#0EA5E9" d="M3,3 H13 V5 H14 V10 H13 V12 H3 V10 H2 V5 H3 Z"/>
+  <path fill="#0284C7" d="M5,1 H11 V3 H5 Z"/>
+  <path fill="#38BDF8" d="M0,7 H2 V9 H0 Z M14,7 H16 V9 H14 Z"/>
+  <path fill="#0C4A6E" d="M3,5 H13 V8 H3 Z"/>
+  <path fill="#E0F2FE" d="M4,6 H7 V7 H4 Z M9,6 H12 V7 H9 Z"/>
+  <path fill="#0EA5E9" d="M5,12 H7 V15 H5 Z M9,12 H11 V15 H9 Z"/>
+</svg>

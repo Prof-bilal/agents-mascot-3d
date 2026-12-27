@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Codex floating teal core mascot — transparent background -->
+  <path fill="#10A37F" d="M5,1 H11 V2 H13 V4 H14 V10 H13 V12 H11 V13 H5 V12 H3 V10 H2 V4 H3 V2 H5 Z"/>
+  <path fill="#0B7A5E" d="M3,10 H13 V12 H11 V13 H5 V12 H3 Z"/>
+  <path fill="#10A37F" d="M0,6 H2 V8 H0 Z M14,6 H16 V8 H14 Z"/>
+  <path fill="#10A37F" d="M5,13 H7 V15 H5 Z M9,13 H11 V15 H9 Z"/>
+  <path fill="#E6FFF8" d="M5,5 H7 V8 H5 Z M9,5 H11 V8 H9 Z"/>
+  <path fill="#062B22" d="M6,6 H7 V8 H6 Z M10,6 H11 V8 H10 Z"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges">
+  <!-- CommandCode gold ninja mascot -->
+  <path fill="#EAB308" d="M3,2 H13 V11 H12 V13 H4 V11 H3 Z"/>
+  <path fill="#FEF08A" d="M2,5 H14 V7 H2 Z"/>
+  <path fill="#422006" d="M4,6 H7 V8 H4 Z M9,6 H12 V8 H9 Z"/>
+  <path fill="#CA8A04" d="M1,6 H3 V9 H1 Z M13,6 H15 V9 H13 Z"/>
+  <path fill="#CA8A04" d="M4,13 H6 V15 H4 Z M10,13 H12 V15 H10 Z"/>
+</svg>

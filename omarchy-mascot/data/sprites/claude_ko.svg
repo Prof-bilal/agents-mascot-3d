@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 10" width="256" height="256" shape-rendering="crispEdges">
+  <!-- Clawd KO state (X_X eyes) -->
+  <path fill="#C46648" d="M2,0 H13 V3 H15 V5 H13 V7 H12 V9 H11 V7 H10 V9 H9 V7 H6 V9 H5 V7 H4 V9 H3 V7 H2 V5 H0 V3 H2 Z"/>
+  <path fill="#1A1210" d="M3,2 H4 V3 H3 Z M5,2 H6 V3 H5 Z M4,3 H5 V4 H4 Z M3,4 H4 V5 H3 Z M5,4 H6 V5 H5 Z"/>
+  <path fill="#1A1210" d="M9,2 H10 V3 H9 Z M11,2 H12 V3 H11 Z M10,3 H11 V4 H10 Z M9,4 H10 V5 H9 Z M11,4 H12 V5 H11 Z"/>
+</svg>
