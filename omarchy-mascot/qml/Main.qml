@@ -151,6 +151,17 @@ Window {
                     arenaEngine.resetAll()
                 }
             }
+
+            Button {
+                text: "✕"
+                flat: true
+                implicitHeight: 24
+                implicitWidth: 24
+                font.pixelSize: 11
+                ToolTip.visible: hovered
+                ToolTip.text: "Quit Omarchy Agent Mascots"
+                onClicked: Qt.quit()
+            }
         }
     }
 
