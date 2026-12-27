@@ -4,6 +4,7 @@
 #include "ManifestLoader.h"
 #include "OverlayController.h"
 #include "PhysicsEngine.h"
+#include "PtyTerminal.h"
 #include "ThemeLoader.h"
 
 #include <QDir>
@@ -319,6 +320,8 @@ int main(int argc, char *argv[]) {
                      sock.toLocal8Bit().constData(),
                      server.errorString().toLocal8Bit().constData());
     }
+
+    qmlRegisterType<PtyTerminal>("OmarchyMascot", 1, 0, "PtyTerminal");
 
     QQmlApplicationEngine engine;
     engine.addImageProvider(QStringLiteral("mascot"), iconProvider);

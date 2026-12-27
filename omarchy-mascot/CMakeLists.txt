@@ -18,6 +18,7 @@ find_package(Qt6 6.5 REQUIRED COMPONENTS
 find_package(LayerShellQt REQUIRED)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(WAYLAND_CLIENT REQUIRED IMPORTED_TARGET wayland-client)
+pkg_check_modules(VTERM REQUIRED IMPORTED_TARGET vterm)
 
 qt_standard_project_setup(REQUIRES 6.5)
 
@@ -41,6 +42,8 @@ add_library(omarchy_mascot_core STATIC
     src/adapters/RawTailAdapter.cpp
     src/CliRunner.h
     src/CliRunner.cpp
+    src/PtyTerminal.h
+    src/PtyTerminal.cpp
 )
 
 target_include_directories(omarchy_mascot_core PUBLIC
@@ -66,6 +69,8 @@ target_link_libraries(omarchy_mascot_core PUBLIC
     Qt6::Svg
     LayerShellQt::Interface
     PkgConfig::WAYLAND_CLIENT
+    PkgConfig::VTERM
+    util
 )
 
 qt_add_executable(omarchy-mascot
@@ -143,3 +148,8 @@ add_executable(test_arena tests/test_arena.cpp)
 target_compile_options(test_arena PRIVATE -Wall -Wextra -Wpedantic)
 target_link_libraries(test_arena PRIVATE omarchy_mascot_core Qt6::Test)
 add_test(NAME test_arena COMMAND test_arena)
+
+add_executable(test_pty tests/test_pty.cpp)
+target_compile_options(test_pty PRIVATE -Wall -Wextra -Wpedantic)
+target_link_libraries(test_pty PRIVATE omarchy_mascot_core Qt6::Test)
+add_test(NAME test_pty COMMAND test_pty)

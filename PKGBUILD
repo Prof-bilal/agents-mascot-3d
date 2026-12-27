@@ -5,7 +5,7 @@ pkgdesc='Native Wayland desktop mascots for 20 AI agent CLIs with zero-token Are
 arch=('x86_64' 'aarch64')
 url='https://github.com/Prof-bilal/agents-mascot-3d'
 license=('MIT')
-depends=('qt6-base' 'qt6-declarative' 'qt6-svg' 'layer-shell-qt' 'wayland')
+depends=('qt6-base' 'qt6-declarative' 'qt6-svg' 'layer-shell-qt' 'wayland' 'libvterm')
 makedepends=('cmake' 'pkgconf')
 
 build() {

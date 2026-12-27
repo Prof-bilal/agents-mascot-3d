@@ -45,6 +45,25 @@ QString CliRunner::activeTier() const {
     return e ? e->adapterTier : QStringLiteral("C");
 }
 
+QString CliRunner::activeLaunchProgram() const {
+    const auto *e = findEntry(m_activeAgentId);
+    if (!e) {
+        return {};
+    }
+    if (!e->resolvedBinary.isEmpty()) {
+        return e->resolvedBinary;
+    }
+    return e->launchCmd.isEmpty() ? e->binary : e->launchCmd.first();
+}
+
+QStringList CliRunner::activeLaunchArgs() const {
+    const auto *e = findEntry(m_activeAgentId);
+    if (!e || e->launchCmd.size() <= 1) {
+        return {};
+    }
+    return e->launchCmd.mid(1);
+}
+
 QString CliRunner::canonicalCwd(const QString &cwd) {
     const QString trimmed = cwd.trimmed();
     if (trimmed.isEmpty()) {

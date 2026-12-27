@@ -48,8 +48,12 @@ Window {
                                               anchorX + mascotSize / 2 - chatBar.width / 2))
         const targetY = Math.max(12, anchorY - chatBar.height - 28)
         chatBar.mascotIndex = index
+        chatBar.mascotId = mascotId
         chatBar.x = targetX
         chatBar.y = targetY
+        if (chatBar.open) {
+            chatBar.open = false
+        }
         chatBar.open = true
         overlayController.chatFocused = true
         root.syncInputMask()
@@ -464,6 +468,7 @@ Window {
         id: chatBar
         open: false
         onCloseRequested: root.closeChat()
+        onGeometryUpdated: root.syncInputMask()
     }
 
     onWidthChanged: root.syncInputMask()

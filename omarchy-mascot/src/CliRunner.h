@@ -50,6 +50,9 @@ public:
     Q_INVOKABLE void stop();
     Q_INVOKABLE void newSession();
     Q_INVOKABLE void openInTerminal();
+    Q_INVOKABLE QString activeLaunchProgram() const;
+    Q_INVOKABLE QStringList activeLaunchArgs() const;
+    Q_INVOKABLE QString loginPath() const { return m_pathEnv; }
 
     // Exposed for deterministic unit testing.
     static bool isValidSessionId(const QString &sessionId);
